@@ -4,7 +4,7 @@
 
 Der Manga Tracker ist eine persönliche App für Manga, Manhwa und Manhua: Lesestand, Bewertungen, neue Kapitel, Tier List und Empfehlungen. Die Daten liegen in deiner eigenen Google-Tabelle, bedient wird alles über eine Web-App für iPhone, iPad und Mac.
 
-[Zur App](https://lobi1994.github.io/Manga-Tracker/) (für die Nutzung ist eine eigene Einrichtung nötig)
+[Eigenen Tracker einrichten](Einrichtung)
 
 <img src="https://raw.githubusercontent.com/lobi1994/Manga-Tracker/main/docs/screenshot.png" width="640" alt="Liste im Manga Tracker mit erfundenen Beispieldaten">
 
