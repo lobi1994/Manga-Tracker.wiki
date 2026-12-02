@@ -32,7 +32,7 @@ The app matches each series to an entry in the AniList database, which provides 
 3. It compares the titles with your list, MangaUpdates and AniList.
 4. In the app you decide whether a title is added. Nothing is added on its own.
 
-The script cannot read posts that require a login. It does not find titles that only appear in comments or in a video. Recognition is not error free.
+Headlines, web addresses and promotional text on the images are not offered as titles. The script cannot read posts that require a login; the app then says why. It does not find titles that only appear in comments or in a video. Recognition is not error free.
 
 ## Recommendations
 

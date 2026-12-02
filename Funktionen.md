@@ -32,7 +32,7 @@ Die App ordnet jede Serie einem Eintrag bei der Datenbank AniList zu. Von dort k
 3. Es gleicht die Titel mit deiner Liste, MangaUpdates und AniList ab.
 4. In der App entscheidest du, ob ein Titel hinzugefügt wird. Von selbst wird nichts angelegt.
 
-Beiträge, die nur mit Anmeldung sichtbar sind, kann das Skript nicht lesen. Titel, die nur in Kommentaren oder im Video vorkommen, findet es nicht. Die Erkennung ist nicht fehlerfrei.
+Überschriften, Adressen und Werbetexte auf den Bildern werden nicht als Titel angeboten. Beiträge, die nur mit Anmeldung sichtbar sind, kann das Skript nicht lesen; die App nennt dann den Grund. Titel, die nur in Kommentaren oder im Video vorkommen, findet es nicht. Die Erkennung ist nicht fehlerfrei.
 
 ## Empfehlungen
 
