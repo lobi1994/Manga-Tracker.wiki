@@ -36,7 +36,7 @@ Beiträge, die nur mit Anmeldung sichtbar sind, kann das Skript nicht lesen. Tit
 
 ## Empfehlungen
 
-Vorschläge aus den AniList-Empfehlungen zu deinen Serien, gewichtet nach deinen Bewertungen. Bereits gelistete Serien werden ausgeblendet. Es gibt Filter, eine Begründung je Vorschlag, das Übernehmen in die Liste und „Kein Interesse“ (mit Rückgängig). Die Liste wird sonntags aktualisiert.
+Vorschläge aus den AniList-Empfehlungen zu deinen Serien, gewichtet nach deinen Bewertungen. Bereits gelistete Serien werden ausgeblendet. Es gibt Filter, eine Begründung je Vorschlag, Links zu AniList und zu offiziellen Plattformen, eine Google-Suche (immer mit dem Zusatz „manhwa“, damit nicht der Anime erscheint), das Übernehmen in die Liste und „Kein Interesse“ (mit Rückgängig). Die Liste wird sonntags aktualisiert.
 
 ## Tier List
 

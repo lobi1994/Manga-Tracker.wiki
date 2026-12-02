@@ -36,7 +36,7 @@ The script cannot read posts that require a login. It does not find titles that 
 
 ## Recommendations
 
-Suggestions based on AniList recommendations for your series, weighted by your ratings. Series already in your list are hidden. There are filters, a reason for each suggestion, adding to your list and “not interested” (with undo). The list is refreshed on Sundays.
+Suggestions based on AniList recommendations for your series, weighted by your ratings. Series already in your list are hidden. There are filters, a reason for each suggestion, links to AniList and to official platforms, a Google search (always with the word “manhwa” added so that the anime does not show up), adding to your list and “not interested” (with undo). The list is refreshed on Sundays.
 
 ## Tier list
 
