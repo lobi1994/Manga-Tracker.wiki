@@ -28,3 +28,4 @@ For text recognition, add the **Drive API** service in Apps Script, run `ocrBere
 | 14 and 15 November | Faster start-up (2.10), Instagram reading directly in the app (2.11) |
 | 16 November | Re-read (2.13) |
 | 20 and 21 November | Tidier interface (2.14 and 2.15) |
+| 2 to 15 December | Search in recommendations, Instagram filter (2.16), “site down” mark (2.17) |

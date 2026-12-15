@@ -9,9 +9,10 @@ Each series has a cover, title, categories, status (reading, hiatus, marinate, c
 ## New chapters
 
 1. The check runs four times a day (around 8:00, 12:00, 17:00 and 23:30) inside Google, even when the app is closed. One source is the WEBTOON feed, for example. Not every series can be checked automatically.
-2. The app learns the usual release day.
-3. If nothing new appears for three weeks, a series you are reading is set to hiatus. When it continues, it can be marked as back from hiatus.
-4. If you like, a summary email for selected series arrives at 18:00.
+2. If a site is only down for a while, mark it in the detail view with **Seite gerade down** (site down right now). It applies to all series of that site: a notice appears at the top, each affected series gets a “Site down” badge, and a filter hides or shows them. The links stay unchanged. The mark ends only by button (“Reachable again”). If the chapter check can no longer reach a site for several series, the app only asks whether it is down and never marks it on its own. The per-series badge “Site no longer available” is meant for sites that are gone for good.
+3. The app learns the usual release day.
+4. If nothing new appears for three weeks, a series you are reading is set to hiatus. When it continues, it can be marked as back from hiatus.
+5. If you like, a summary email for selected series arrives at 18:00.
 
 ## Reading progress overlay (optional)
 

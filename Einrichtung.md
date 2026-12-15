@@ -28,3 +28,4 @@ Für die Texterkennung in Apps Script den Dienst **Drive API** hinzufügen, einm
 | 14. und 15. November | Schnellerer Start (2.10), Instagram-Auswertung direkt in der App (2.11) |
 | 16. November | Erneut lesen (2.13) |
 | 20. und 21. November | Aufgeräumte Oberfläche (2.14 und 2.15) |
+| 2. bis 15. Dezember | Suche bei Empfehlungen, Instagram-Filter (2.16), Markierung „Seite gerade down“ (2.17) |

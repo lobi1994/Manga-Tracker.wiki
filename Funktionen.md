@@ -9,9 +9,10 @@ Jede Serie hat Cover, Titel, Kategorien, Status (Lese ich gerade, Hiatus, Marina
 ## Neue Kapitel
 
 1. Die Prüfung läuft viermal täglich (gegen 8, 12, 17 und 23:30 Uhr) in Google, auch wenn die App geschlossen ist. Als Quelle dient zum Beispiel der Feed von WEBTOON. Nicht jede Serie lässt sich automatisch prüfen.
-2. Die App lernt den üblichen Erscheinungstag.
-3. Kommt drei Wochen lang nichts Neues, wird eine laufende Serie auf Hiatus gesetzt. Geht es weiter, kann sie als „Zurück aus Hiatus“ markiert werden.
-4. Auf Wunsch kommt um 18 Uhr eine Sammelmail zu ausgewählten Serien.
+2. Ist eine Seite nur vorübergehend nicht erreichbar, markierst du sie in der Detailansicht mit **Seite gerade down**. Das gilt für alle Serien dieser Seite: Oben steht ein Hinweis, und jede betroffene Serie trägt das Schild „Seite down“. Ein Filter blendet diese Serien aus oder ein. Die Links bleiben unverändert. Die Markierung endet nur per Knopf („Wieder erreichbar“). Erreicht die Kapitelprüfung eine Seite bei mehreren Serien nicht mehr, fragt die App nur nach, ob sie down ist, und markiert nie von selbst. Das Schild „Seite nicht mehr verfügbar“ (pro Serie) ist für Seiten gedacht, die dauerhaft weg sind.
+3. Die App lernt den üblichen Erscheinungstag.
+4. Kommt drei Wochen lang nichts Neues, wird eine laufende Serie auf Hiatus gesetzt. Geht es weiter, kann sie als „Zurück aus Hiatus“ markiert werden.
+5. Auf Wunsch kommt um 18 Uhr eine Sammelmail zu ausgewählten Serien.
 
 ## Lesestand-Overlay (optional)
 
